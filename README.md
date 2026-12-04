@@ -1,7 +1,17 @@
 # Umed Jamal Nouri
 
-**Senior B.Sc. Electrical Engineering Student · Salahaddin University – Erbil**  
+**Huawei Certified ICT Associate – Artificial Intelligence (`HCIA-AI`) · Senior B.Sc. Electrical Engineering Student · Salahaddin University – Erbil**  
 Focusing on **Artificial Intelligence**, **Machine Learning**, **Deep Learning (PyTorch)**, and **Computer Vision** — building practical end-to-end systems, reproducible ML pipelines, and developer tools.
+
+---
+
+### Certifications & Verified Credentials
+
+![Huawei Certified HCIA-AI](https://img.shields.io/badge/Huawei_Certified-HCIA--AI_V4.0-10B981?style=flat-square&logo=huawei&logoColor=white)
+
+| Certification | Credential Details | Verification |
+| :--- | :--- | :--- |
+| **Huawei Certified ICT Associate – Artificial Intelligence (`HCIA-AI V4.0`)** | **Certificate No.:** `010102001405810462171409` · **Valid Through:** `Dec 02, 2029` | [Verify on Huawei Talent Portal](https://e.huawei.com/en/talent/#/cert/certificate-verification) · [View Official Certificate](https://github.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/blob/main/assets/Huawei_HCIA_AI_Certificate_Umed_Jamal.jpg) |
 
 ---
 
@@ -21,7 +31,7 @@ Focusing on **Artificial Intelligence**, **Machine Learning**, **Deep Learning (
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| [**HCIA-AI-V4.0-Certification-Preparation**](https://github.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation) | Complete Huawei HCIA-AI V4.0 (`H13-311_V4.0`) suite: 473-slide courseware, verified 60Q recalls, 885-item 5-mode CBT simulator, study guides, and executed ML/PyTorch vision labs | `Python` · `PyTorch` · `Scikit-Learn` · `NumPy` |
+| [**HCIA-AI-V4.0-Certification-Preparation**](https://github.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation) | Complete Huawei HCIA-AI V4.0 (`H13-311_V4.0`) suite: 473-slide courseware, verified 60Q recalls, 900 Verified V4.0 Items 5-mode CBT simulator, CNN Math & PyTorch Code Mastery guide, and executed ML/PyTorch vision labs | `Python` · `PyTorch` · `Scikit-Learn` · `NumPy` |
 | [**Credit-Risk-Scoring-ML**](https://github.com/UmedJaMala/Credit-Risk-Scoring-ML) | End-to-end B2B credit risk & limit scoring pipeline with imbalanced handling, REST API, and interactive web dashboard | `Python` · `XGBoost` · `SMOTE` · `FastAPI` · `Streamlit` |
 
 ---
