@@ -7,11 +7,9 @@ Focusing on **Artificial Intelligence**, **Machine Learning**, **Deep Learning (
 
 ### Certifications & Verified Credentials
 
-![Huawei Certified HCIA-AI](https://img.shields.io/badge/Huawei_Certified-HCIA--AI_V4.0-10B981?style=flat-square&logo=huawei&logoColor=white)
+![Huawei Certified HCIA-AI V4.0](https://img.shields.io/badge/Huawei_Certified-HCIA--AI_V4.0-10B981?style=flat-square&logo=huawei&logoColor=white)
 
-| Certification | Credential Details | Verification |
-| :--- | :--- | :--- |
-| **Huawei Certified ICT Associate – Artificial Intelligence (`HCIA-AI V4.0`)** | **Certificate No.:** `010102001405810462171409` · **Valid Through:** `Dec 02, 2029` | [Verify on Huawei Talent Portal](https://e.huawei.com/en/talent/#/cert/certificate-verification) · [View Official Certificate](https://github.com/UmedJaMala/HCIA-AI-V4.0-Certification-Preparation/blob/main/assets/Huawei_HCIA_AI_Certificate_Umed_Jamal.jpg) |
+- **Huawei Certified ICT Associate – Artificial Intelligence (`HCIA-AI V4.0`)** · **Valid Through:** `Dec 02, 2029` · [Huawei Talent Certification Portal](https://e.huawei.com/en/talent/)
 
 ---
 
